@@ -1,0 +1,11 @@
+#Git ignore rules
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.DS_Store
+*.db
+*.sqlite3
+.pytest_cache/
