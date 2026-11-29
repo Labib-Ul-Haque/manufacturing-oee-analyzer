@@ -4,7 +4,12 @@ An interactive Industry 4.0 production analytics and condition-monitoring dashbo
 
 🔗 **Live Interactive App:** [Launch on Streamlit Community Cloud](https://manufacturing-oee-analyzer-by-haque-labib.streamlit.app/)
 
-![Dashboard Preview](assets/dashboard_preview.png)
+![overview_dashboard Preview](assets/overview_dashboard.png)
+![overview_dashboard Preview](assets/overview_dashboard.png)
+![oee_analytics Preview](assets/oee_analytics.png)
+![Downtime_Analysis Preview](assets/Downtime_Analysis.png)
+![Predictive_Maintenance Preview](assets/Predictive_Maintenance.png)
+![Production_Reports Preview](assets/Production_Reports.png)
 
 ---
 
