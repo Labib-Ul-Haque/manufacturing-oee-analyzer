@@ -2,7 +2,7 @@
 
 An interactive Industry 4.0 production analytics and condition-monitoring dashboard built with **Python**, **Streamlit**, **Plotly**, **SQLite**, and **Scikit-learn**. Designed to calculate standardized Overall Equipment Effectiveness (OEE), isolate downtime bottlenecks via Pareto analysis, and flag anomalous machine telemetry shifts.
 
-🔗 **Live Interactive App:** [Launch on Streamlit Community Cloud](https://https://https://manufacturing-oee-analyzer-by-haque-labib.streamlit.app/)
+🔗 **Live Interactive App:** [Launch on Streamlit Community Cloud](https://manufacturing-oee-analyzer-by-haque-labib.streamlit.app/)
 
 ![Dashboard Preview](assets/dashboard_preview.png)
 
